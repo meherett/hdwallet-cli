@@ -7,11 +7,12 @@
 # nuitka-project: --onefile
 # nuitka-project: --standalone
 # nuitka-project: --follow-imports
-# nuitka-project: --output-dir=build
 # nuitka-project: --include-package=hdwallet
 # nuitka-project: --include-package-data=hdwallet
 # nuitka-project: --include-data-dir=hdwallet/mnemonics=hdwallet/mnemonics
+# nuitka-project: --output-filename=hdwallet.exe
 # nuitka-project: --windows-console-mode=force
+# nuitka-project: --output-dir=build
 
 from hdwallet.cli.__main__ import cli_main
 
